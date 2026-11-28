@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/cleaning-mdakhn-whwd-mtaam-hafar-albatin/sitemap.xml
